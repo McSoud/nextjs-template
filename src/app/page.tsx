@@ -1,9 +1,7 @@
-import Main from "@/components/template/Main";
-
 export default function PageHome() {
   return (
-    <Main id="home">
+    <main id="home-content">
       <h1 hidden>Home</h1>
-    </Main>
+    </main>
   );
 }
